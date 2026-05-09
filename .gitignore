@@ -1,0 +1,29 @@
+# Claude Code local config (machine-specific paths + permissions)
+.claude/settings.local.json
+
+# Scaffolded squad projects (may contain real business data)
+projects/*/
+!projects/.gitkeep
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (in case any project pulls deps)
+node_modules/
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
